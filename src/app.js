@@ -3,7 +3,7 @@ import express from 'express';
 const app = express();
 
 app.get('/', (req, res) => {
-    res.status(200).send('Welcome from acquisitions')
-})
+  res.status(200).send('Welcome from acquisitions');
+});
 
-export default app
+export default app;
